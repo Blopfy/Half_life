@@ -84,3 +84,19 @@ images/git_issue_2.png
 
 hours spent : 4 
 
+Day 4 
+
+Start on day 4. Scratched the whole project on cadonshape and tried doing it better on tinkercad instead, cus Cadonshape was having issues rendering stuff and I also just didnt understand how the surfaces were working and tinker cad just seemed alot easier and more on my level compared ot cadonshape which seemed alot more advanced.
+
+Worked on first just understanding the gui and like what i can do with it. pretty easy to understnad wayyyy easier than cadonshape think i made the right choice. made some basic building blocks on what will be the future track. Understanding the elevation and like how it all ties in is so much easier on tinker much happier with this choice.
+
+Stared work on the track looks somewhat decent now i think still got room for alotta improvment but uk itll sort itself out. finally feeling like i can actually do this and now im actually starting to understand this alot easier i shouldve just done tinker from the beginning cadonshape was wayy to challenging for me but this one is pretty nice.
+
+images/tinker_cad(1)
+images/building_blcoks
+images/end_of_track
+images/dev_of_track
+
+tldr: scratched the last track and had to start over on tinker but its alot easier to understand and finishing the track is gonna be done in no time.
+
+hours spent: 3 
