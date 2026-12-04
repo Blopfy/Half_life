@@ -1,32 +1,26 @@
-# 3D Marble Run (Onshape)
+# Half_life
 
-A 3D marble run CAD model created in **Onshape**. This project explores 2D sketching, construction planes, profile cross-sections, and sweeping geometry to build marble tracks and assemblies.
+A modular marble run designed in Tinkercad for a Hack Club project.
 
-## Project Overview
+![Half_life Tinkercad Marble Run](path/to/your/tinkercad-render.png)
 
-- **CAD Software:** Onshape (`marble_run`)
-- **Core Modeling Workflow:** 2D Sketch → Cross-Section Face → Sweep along Path / Construction Planes
+`Half_life` is a multi-tier marble track built from modular straight chutes, curved corner connectors, and a drop/end block modeled on the Tinkercad workplane[cite: 2].
 
-## Visuals & Progress
+## Features
 
-### Full Assembly / Track Concept
-![Marble Run 3D Concept](images/marble-run-assembly.png)
+- **Blue straight track segments** with recessed channels to guide the marble along descending runs[cite: 2].
+- **Yellow 90-degree corner blocks** with curved guide grooves to redirect marbles between straight sections[cite: 2].
+- **Red end/drop block** positioned at the lower exit point of the run[cite: 2].
+- **Zigzag / multi-level layout** that transitions marbles through turns and drops across the workplane[cite: 2].
 
-### Track Layout & Construction Plane
-![Track Layout and Plane 2](images/track-layout-plane2.png)
+## CAD Model
 
-### Sweep Profile & Path (`Sweep 1`)
-![Track Profile Sweep](images/track-profile-sweep.png)
+The entire track assembly was created in **Tinkercad** using grooved straight rails, corner turning blocks, and an end receiver block aligned along the workplane[cite: 2].
 
-## Modeling Notes
+- **Design Tool:** Tinkercad[cite: 2]
+- **Repository:** [github.com/Blopfy/Half_life](https://github.com/Blopfy/Half_life/)
 
-- **2D Sketches & Profiles:** Start with 2D sketches to define the track cross-section and path geometry.
-- **Planes & Paths:** Use reference planes and sketch edges to guide track curves and transitions.
-- **Sweep Feature:** Sweep a 2D face along a selected sketch path edge to generate 3D track channels.
-- **Assembly & Iteration:** Combine track sections, supports, and catch/runout features into a complete marble run layout.
+## Files
 
-## How to View / Open in Onshape
-
-1. Open **Onshape** in your browser.
-2. Open the **`marble_run`** document (`Main` workspace / `Part Studio 1` and `Assembly 1`).
-3. Export parts or assemblies (e.g., `.STL` or `.STEP`) if you want to 3D print or inspect them in another CAD tool.
+- `*.stl` / `*.obj` — Exported 3D model files (add your exported filenames here).
+- `README.md` — Project overview and documentation.
