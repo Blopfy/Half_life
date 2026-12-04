@@ -5,6 +5,11 @@ A modular marble run designed in Tinkercad for a Hack Club project.
 ![Half_life Tinkercad Marble Run](Screenshot 2026-12-04 120226.png)
 ![image_2](Screenshot 2026-11-29 182734.png)
 
+## Bill of Materials
+
+| Part / Material | Description | Quantity | Unit Price | Buying Link |
+| :--- | :--- | :---: | :---: | :--- |
+| Filament (SUNLU Multicolour 1kg) | 3D printing the modular marble run tracks, corners, and support pillars | 1 | $22.46 | [RadioGearBD](https://radiogearbd.com/product/sanlu-tpu-filament-multicolour-1kg) |
 
 `Half_life` is a multi-tier marble track built from modular straight chutes, curved corner connectors, and a drop/end block modeled on the Tinkercad workplane.
 
