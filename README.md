@@ -2,9 +2,9 @@
 
 A modular marble run designed in Tinkercad for a Hack Club project.
 
-![Half_life Tinkercad Marble Run](path/to/your/tinkercad-render.png)
+![Half_life Tinkercad Marble Run](Screenshot 2026-12-04 120226.png)
 
-`Half_life` is a multi-tier marble track built from modular straight chutes, curved corner connectors, and a drop/end block modeled on the Tinkercad workplane[cite: 2].
+`Half_life` is a multi-tier marble track built from modular straight chutes, curved corner connectors, and a drop/end block modeled on the Tinkercad workplane.
 
 ## Features
 
@@ -15,7 +15,7 @@ A modular marble run designed in Tinkercad for a Hack Club project.
 
 ## CAD Model
 
-The entire track assembly was created in **Tinkercad** using grooved straight rails, corner turning blocks, and an end receiver block aligned along the workplane[cite: 2].
+The entire track assembly was created in **Tinkercad** using grooved straight rails, corner turning blocks, and an end receiver block aligned along the workplane.
 
 - **Design Tool:** Tinkercad[cite: 2]
 - **Repository:** [github.com/Blopfy/Half_life](https://github.com/Blopfy/Half_life/)
