@@ -4,6 +4,9 @@ A modular marble run designed in Tinkercad for a Hack Club project.
 
 ![Half_life Tinkercad Marble Run](https://github.com/Blopfy/Half_life/blob/31e6b12889c6588a296e4e6c1b0f187a552633ef/Screenshot%202026-12-11%20182409.png)
 
+Onshape Link : https://cad.onshape.com/documents/0ca90f4182aa48a2aaeba7d7/w/b320e0b49606803a85b14639/e/8a6aada596224fbafec99fd2?renderMode=0&uiState=6b1bedfd39a561a767e8b3cd
+
+
 ## Bill of Materials
 
 | Part / Material | Description | Quantity | Unit Price | Buying Link |
