@@ -3,7 +3,6 @@
 A modular marble run designed in Tinkercad for a Hack Club project.
 
 ![Half_life Tinkercad Marble Run](https://github.com/Blopfy/Half_life/blob/31e6b12889c6588a296e4e6c1b0f187a552633ef/Screenshot%202026-12-11%20182409.png)
-![image_2](https://github.com/Blopfy/Half_life/blob/31e6b12889c6588a296e4e6c1b0f187a552633ef/Screenshot%202026-12-11%20182409.png)
 
 ## Bill of Materials
 
